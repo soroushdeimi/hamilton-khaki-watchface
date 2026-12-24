@@ -1,0 +1,8 @@
+# build artifacts
+*.wgt
+.buildResult/
+.sign/
+# editor/scratch
+*.bak*
+compare.html
+.DS_Store

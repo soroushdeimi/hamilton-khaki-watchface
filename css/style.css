@@ -1,0 +1,20 @@
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    background: #000;
+    font-family: Arial, Helvetica, sans-serif;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body { display: flex; align-items: center; justify-content: center; }
+#dial { display: block; width: 100%; height: 100%; }
+.dial-number { fill: url(#numeralMetal); font-size: 27px; font-weight: bold; stroke: #656364; stroke-width: .65; }
+.chapter-label { fill: #d9d9d6; font-size: 11.5px; }
+.counter-label { fill: #eeeee9; font-size: 13px; font-weight: bold; }
+.center-label { fill: #d5d4d0; font-size: 12px; font-weight: bold; }
+.pusher { cursor: pointer; outline: none; }
+.pusher:active .pusher-cap, .pusher:focus .pusher-cap { stroke: #deded8; }
